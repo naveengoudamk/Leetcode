@@ -17,7 +17,6 @@ class Solution {
                 int rootX = dsu.find(res[0]);
                 int rootY = dsu.find(res[1]);
 
-                // Check if merging rootU and rootV connects restricted pair (x, y)
                 if ((rootX == rootU && rootY == rootV) || (rootX == rootV && rootY == rootU)) {
                     canBeFriends = false;
                     break;
@@ -35,7 +34,6 @@ class Solution {
         return result;
     }
 
-    // Standard Disjoint Set Union with Path Compression and Union by Rank
     private static class DSU {
         int[] parent;
         int[] rank;
