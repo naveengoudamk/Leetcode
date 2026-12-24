@@ -457,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/naveengoudamk/Leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/naveengoudamk/Leetcode/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/naveengoudamk/Leetcode/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/naveengoudamk/Leetcode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/naveengoudamk/Leetcode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/naveengoudamk/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/naveengoudamk/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1235,4 +1236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/naveengoudamk/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/naveengoudamk/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
